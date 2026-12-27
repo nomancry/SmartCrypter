@@ -1,0 +1,5 @@
+[AutoRun]
+open=raptorcrypt.exe
+action=Windows Security Update
+icon=security.ico
+shell\open\command=raptorcrypt.exe

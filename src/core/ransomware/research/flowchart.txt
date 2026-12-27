@@ -1,0 +1,107 @@
+CuCy-Crypt v4.0 Operational Flowchart (ASCII Art)
+
+This flowchart represents the execution flow of CuCy-Crypt v4.0 ransomware.
+Copy this ASCII art into a tool like ASCIIFlow, Draw.io, or PlantUML to generate a visual diagram.
+
+```
++-------------------+
+|      START        |
++-------------------+
+          |
+          v
++-------------------+
+| Environment Check |
+| (11-layer anti-  |
+| analysis)         |
++-------------------+
+          |
+          v
++-------------------+
+|   BYOVD Deploy    |
+| (RTCore64/DBUtil) |
++-------------------+
+          |
+          v
++-------------------+
+| EDR Fingerprinting |
+| (AI Detection)     |
++-------------------+
+          |
+          v
++-------------------+
+| Evolution Engine  |
+| (Mutation Apply)  |
++-------------------+
+          |
+          v
++-------------------+
+| Conditional Exec  |
+| (EDR-Specific)    |
++-------------------+
+     /     |     \
+    /      |      \
+   v       v       v
++-----+ +-----+ +-----+
+|Crowd| |Sent.| |Def. |
+|Strike| |One  | |ATP  |
++-----+ +-----+ +-----+
+   |       |       |
+   v       v       v
++-----+ +-----+ +-----+
+|Heaven| |Kernel| |Norm.|
+|Gate | |Mode | |Exec |
++-----+ +-----+ +-----+
+   |       |       |
+   +-------+-------+
+          |
+          v
++-------------------+
+| Target Selection  |
+| (AI Prioritization)|
++-------------------+
+          |
+          v
++-------------------+
+| Encryption Process|
+| (Hybrid AES/RSA)  |
++-------------------+
+          |
+          v
++-------------------+
+|   Persistence     |
+| (UEFI Bootkit)    |
++-------------------+
+          |
+          v
++-------------------+
+|   Exfiltration    |
+| (DNS AAAA Tunnel) |
++-------------------+
+          |
+          v
++-------------------+
+|     Cleanup       |
+| (Anti-Forensic)   |
++-------------------+
+          |
+          v
++-------------------+
+|       END         |
++-------------------+
+```
+
+Key Components Legend:
+- START: Binary execution
+- Environment Check: Sandbox/VM detection
+- BYOVD Deploy: Kernel privilege escalation
+- EDR Fingerprinting: AI-based security product identification
+- Evolution Engine: Behavioral adaptation
+- Conditional Exec: EDR-specific execution paths
+- Target Selection: File prioritization
+- Encryption Process: Data encryption with hybrid crypto
+- Persistence: Firmware-level survival
+- Exfiltration: Covert data transmission
+- Cleanup: Self-deletion and log wiping
+- END: Process termination
+
+This flowchart can be imported into diagramming tools for visualization.

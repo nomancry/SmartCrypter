@@ -1,0 +1,98 @@
+# Cargo.toml — RaptorCrypt Cryptojacking v1.0
+# Monero (XMR) CPU miner with AI optimization — Production-grade
+
+[package]
+name = "raptorcrypt-cryptojacking"
+version = "1.0.0"
+edition = "2021"
+authors = ["RaptorCrypt Attack Team"]
+description = "AI-powered Monero cryptojacking with stealth persistence"
+license = "UNLICENSED"
+publish = false
+
+[profile.release]
+strip = true
+opt-level = 'z'
+lto = true
+codegen-units = 1
+panic = "abort"
+overflow-checks = false
+debug = false
+debug-assertions = false
+incremental = false
+
+[profile.release.build-override]
+opt-level = 'z'
+codegen-units = 1
+
+# ===================================================================
+# Dependencies — Optimized for cryptojacking
+# ===================================================================
+[dependencies]
+aes-gcm-siv = "0.11"
+rand = "0.8"
+base64 = "0.22"
+reqwest = { version = "0.12", features = ["json", "rustls-tls"], default-features = false }
+tokio = { version = "1.0", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha3 = "0.10"
+blake2 = "0.10"
+rayon = "1.10"
+ort = "2.0.0-rc.10" # ONNX runtime for AI mining optimization
+chrono = { version = "0.4", features = ["clock"] }
+whoami = "1.5"
+sysinfo = "0.30"
+hex = "0.4"
+[dependencies.windows]
+version = "0.58"
+features = [
+    "Win32_Foundation",
+    "Win32_System_Threading",
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_SystemInformation",
+    "Win32_Storage_FileSystem",
+    "Win32_Security",
+    "Win32_System_Power",
+]
+
+# RandomX for Monero mining
+[dependencies.randomx-rs]
+version = "1.4"
+
+# ===================================================================
+# Build script — Polymorphic generation
+# ===================================================================
+[build-dependencies]
+rand = "0.8"
+
+# ===================================================================
+# Target — Windows 64-bit
+# ===================================================================
+[target.'cfg(windows)'.dependencies]
+winapi = { version = "0.3", features = [
+    "processthreadsapi",
+    "winbase",
+    "handleapi",
+    "minwindef",
+]}
+
+# ===================================================================
+# Features
+# ===================================================================
+[features]
+default = []
+stealth = []         # Stealth mining mode
+aggressive = []      # Maximum CPU usage
+ai_optimize = []     # AI-powered mining optimization
+
+# ===================================================================
+# Binary
+# ===================================================================
+[[bin]]
+name = "cryptojacker"
+path = "src/main.rs"
+
+[[bin]]
+name = "miner"
+path = "src/miner.rs"

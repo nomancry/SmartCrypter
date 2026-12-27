@@ -1,0 +1,8 @@
+pandas
+numpy
+scikit-learn
+onnx
+onnxruntime
+skl2onnx
+cryptography
+onnxruntime-extensions

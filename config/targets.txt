@@ -1,0 +1,7 @@
+# Sample target IPs for testing
+# In production, use masscan or shodan to generate real targets
+192.168.1.100
+192.168.1.101
+10.0.0.1
+172.16.0.1
+# Add real IoT/VPS IPs here from masscan/shodan

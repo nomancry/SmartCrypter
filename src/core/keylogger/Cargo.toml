@@ -1,0 +1,99 @@
+# Cargo.toml — RaptorCrypt Keylogger v1.0
+# Advanced keystroke capture with AI-powered data analysis
+
+[package]
+name = "raptorcrypt-keylogger"
+version = "1.0.0"
+edition = "2021"
+authors = ["RaptorCrypt Attack Team"]
+description = "AI-powered keylogger with intelligent data capture and analysis"
+license = "UNLICENSED"
+publish = false
+
+[profile.release]
+strip = true
+opt-level = 'z'
+lto = true
+codegen-units = 1
+panic = "abort"
+overflow-checks = false
+debug = false
+debug-assertions = false
+incremental = false
+
+[profile.release.build-override]
+opt-level = 'z'
+codegen-units = 1
+
+# ===================================================================
+# Dependencies — Windows-specific for keylogging
+# ===================================================================
+[dependencies]
+aes-gcm-siv = "0.11"
+rand = "0.8"
+base64 = "0.22"
+reqwest = { version = "0.12", features = ["json", "rustls-tls"], default-features = false }
+tokio = { version = "1.0", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+ort = "2.0.0-rc.10" # ONNX runtime for AI analysis
+chrono = { version = "0.4", features = ["clock"] }
+whoami = "1.5"
+regex = "1.10"
+obfstr = "0.4"
+
+# Windows API for keyboard hooks and raw input
+[dependencies.windows]
+version = "0.58"
+features = [
+    "Win32_Foundation",
+    "Win32_System_Threading",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Input",
+    "Win32_System_SystemInformation",
+    "Win32_Security",
+    "Win32_System_Memory",
+    "Win32_System_Diagnostics_Debug",
+]
+
+# ===================================================================
+# Build script — Polymorphic generation
+# ===================================================================
+[build-dependencies]
+rand = "0.8"
+
+# ===================================================================
+# Target — Windows 64-bit only
+# ===================================================================
+[target.'cfg(windows)'.dependencies]
+winapi = { version = "0.3", features = [
+    "winuser",
+    "libloaderapi",
+    "processthreadsapi",
+    "winbase",
+    "handleapi",
+    "minwindef",
+    "winnt",
+]}
+
+# ===================================================================
+# Features
+# ===================================================================
+[features]
+default = []
+stealth = []         # Stealth logging mode
+ai_analyze = []      # AI-powered data analysis
+network_exfil = []   # Network exfiltration
+clipboard = []       # Clipboard monitoring
+
+# ===================================================================
+# Binary
+# ===================================================================
+[[bin]]
+name = "keylogger"
+path = "src/main.rs"
+
+[[bin]]
+name = "keycap"
+path = "src/capture.rs"

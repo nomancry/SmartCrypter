@@ -1,0 +1,7 @@
+# WARNING: Shortened URLs can mask destination and be used maliciously.
+# These are example short links shown in a sanitized form for research/education only.
+https://bit[.]ly/3neuro2025
+https://tinyurl[.]com/raptorcryptv5
+https://short[.]est/neuro5
+
+# Note: Resolve shortened links in a controlled environment (e.g., sandbox) and avoid visiting unknown shortened URLs with your production browser.

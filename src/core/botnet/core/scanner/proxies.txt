@@ -1,0 +1,5 @@
+# Sample proxy list for infection evasion
+# Format: host:port
+# In production, use real proxy lists
+# 192.168.1.1:8080
+# 10.0.0.1:3128
